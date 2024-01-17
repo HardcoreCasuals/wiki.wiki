@@ -1,0 +1,1 @@
+Concepts relative to the way we organise our codebase.  
